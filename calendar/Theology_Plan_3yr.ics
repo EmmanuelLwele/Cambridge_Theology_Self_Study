@@ -1,0 +1,2023 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Theology Tripos Self-Study//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Cambridge Theology Plan (3 years)
+BEGIN:VEVENT
+UID:trip-0@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270111
+SUMMARY:Wk 1: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-1@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270111
+SUMMARY:Wk 1: A1b: Elementary New Testament Greek
+DESCRIPTION:Orientation: read the syllabus\, set up flashcards\, learn or
+  review the script. Output: Script and sound drills. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-2@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270118
+SUMMARY:Wk 2: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Sources inside and outside the New Testament\; The Synoptic p
+ roblem and Gospel genre. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-3@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270118
+SUMMARY:Wk 2: A1b: Elementary New Testament Greek
+DESCRIPTION:Orientation: read the syllabus\, set up flashcards\, learn or
+  review the script. Output: Script and sound drills. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-4@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270125
+SUMMARY:Wk 3: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:First-century Palestine\; Jesus and John the Baptist. Output:
+  Reading notes and a source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-5@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270125
+SUMMARY:Wk 3: A1b: Elementary New Testament Greek
+DESCRIPTION:Orientation: read the syllabus\, set up flashcards\, learn or
+  review the script. Output: Script and sound drills. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-6@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270201
+SUMMARY:Wk 4: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:The Kingdom of God\; Miracles and exorcisms. Output: Essay 1 
+ (2\,000 words). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-7@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270201
+SUMMARY:Wk 4: A1b: Elementary New Testament Greek
+DESCRIPTION:Orientation: read the syllabus\, set up flashcards\, learn or
+  review the script. Output: Script and sound drills. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-8@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270208
+SUMMARY:Wk 5: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Parables\; Ethics. Output: Reading notes and a source comment
+ ary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-9@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270208
+SUMMARY:Wk 5: A1b: Elementary New Testament Greek
+DESCRIPTION:Alphabet\, breathings and accents\; First and second declensi
+ on nouns\; the article. Output: Exercises and 10 to 15 lines of reading. 
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-10@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+SUMMARY:Wk 6: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Jesus and Jewish law\; Jesus and the authorities. Output: Rea
+ ding notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-11@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270215
+SUMMARY:Wk 6: A1b: Elementary New Testament Greek
+DESCRIPTION:Alphabet\, breathings and accents\; First and second declensi
+ on nouns\; the article. Output: Exercises and 10 to 15 lines of reading. 
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-12@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+SUMMARY:Wk 7: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Self-understanding. Output: Essay 2 (2\,000 words). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-13@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270222
+SUMMARY:Wk 7: A1b: Elementary New Testament Greek
+DESCRIPTION:Alphabet\, breathings and accents\; First and second declensi
+ on nouns\; the article. Output: Exercises and 10 to 15 lines of reading. 
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-14@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+SUMMARY:Wk 8: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Trial and crucifixion. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-15@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270301
+SUMMARY:Wk 8: A1b: Elementary New Testament Greek
+DESCRIPTION:Alphabet\, breathings and accents\; First and second declensi
+ on nouns\; the article. Output: Exercises and 10 to 15 lines of reading. 
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-16@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270308
+SUMMARY:Wk 9: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Resurrection. Output: Reading notes and a source commentary. 
+ 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-17@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270308
+SUMMARY:Wk 9: A1b: Elementary New Testament Greek
+DESCRIPTION:Present and imperfect tenses\; Future and aorist tenses. Outp
+ ut: Exercises and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-18@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270315
+SUMMARY:Wk 10: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-19@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270315
+SUMMARY:Wk 10: A1b: Elementary New Testament Greek
+DESCRIPTION:Present and imperfect tenses\; Future and aorist tenses. Outp
+ ut: Exercises and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-20@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:Wk 11: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-21@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270322
+SUMMARY:Wk 11: A1b: Elementary New Testament Greek
+DESCRIPTION:Present and imperfect tenses\; Future and aorist tenses. Outp
+ ut: Exercises and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-22@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+SUMMARY:Wk 12: A3: Jesus and the Origins of the Gospels
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-23@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270329
+SUMMARY:Wk 12: A1b: Elementary New Testament Greek
+DESCRIPTION:Present and imperfect tenses\; Future and aorist tenses. Outp
+ ut: Exercises and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-24@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+SUMMARY:Wk 13: A5: The Question of God
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-25@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270405
+SUMMARY:Wk 13: A1b: Elementary New Testament Greek
+DESCRIPTION:Third declension and adjectives. Output: Exercises and 10 to 
+ 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-26@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270412
+SUMMARY:Wk 14: A5: The Question of God
+DESCRIPTION:God as being\; God as Trinity. Output: Reading notes. 10 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-27@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270412
+SUMMARY:Wk 14: A1b: Elementary New Testament Greek
+DESCRIPTION:Third declension and adjectives. Output: Exercises and 10 to 
+ 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-28@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+SUMMARY:Wk 15: A5: The Question of God
+DESCRIPTION:God as Word\, and how language can speak of God\; Holiness\, 
+ beauty\, truth and justice. Output: Reading notes and a source commentary
+ . 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-29@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270419
+SUMMARY:Wk 15: A1b: Elementary New Testament Greek
+DESCRIPTION:Third declension and adjectives. Output: Exercises and 10 to 
+ 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-30@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270426
+SUMMARY:Wk 16: A5: The Question of God
+DESCRIPTION:Creation as gift\; Creation in art\, temple and laboratory. O
+ utput: Essay 1 (2\,000 words). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-31@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270426
+SUMMARY:Wk 16: A1b: Elementary New Testament Greek
+DESCRIPTION:Third declension and adjectives. Output: Exercises and 10 to 
+ 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-32@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270503
+SUMMARY:Wk 17: A5: The Question of God
+DESCRIPTION:Providence and hope\; Evil as privation. Output: Reading note
+ s and a source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-33@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270503
+SUMMARY:Wk 17: A1b: Elementary New Testament Greek
+DESCRIPTION:Middle and passive voices. Output: Exercises and 10 to 15 lin
+ es of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-34@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270510
+SUMMARY:Wk 18: A5: The Question of God
+DESCRIPTION:Desire\, contingency and the devil. Output: Reading notes. 10
+  hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-35@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270510
+SUMMARY:Wk 18: A1b: Elementary New Testament Greek
+DESCRIPTION:Middle and passive voices. Output: Exercises and 10 to 15 lin
+ es of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-36@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270517
+SUMMARY:Wk 19: A5: The Question of God
+DESCRIPTION:Lament and death. Output: Essay 2 (2\,000 words). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-37@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270517
+SUMMARY:Wk 19: A1b: Elementary New Testament Greek
+DESCRIPTION:Middle and passive voices. Output: Exercises and 10 to 15 lin
+ es of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-38@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270524
+SUMMARY:Wk 20: A5: The Question of God
+DESCRIPTION:Theodicy and its critics. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-39@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270524
+SUMMARY:Wk 20: A1b: Elementary New Testament Greek
+DESCRIPTION:Middle and passive voices. Output: Exercises and 10 to 15 lin
+ es of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-40@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270531
+SUMMARY:Wk 21: A5: The Question of God
+DESCRIPTION:The banality of evil. Output: Reading notes and a source comm
+ entary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-41@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270531
+SUMMARY:Wk 21: A1b: Elementary New Testament Greek
+DESCRIPTION:Participles. Output: Exercises and 10 to 15 lines of reading.
+  4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-42@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270607
+SUMMARY:Wk 22: A5: The Question of God
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-43@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270607
+SUMMARY:Wk 22: A1b: Elementary New Testament Greek
+DESCRIPTION:Participles. Output: Exercises and 10 to 15 lines of reading.
+  4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-44@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+SUMMARY:Wk 23: A5: The Question of God
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-45@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270614
+SUMMARY:Wk 23: A1b: Elementary New Testament Greek
+DESCRIPTION:Participles. Output: Exercises and 10 to 15 lines of reading.
+  4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-46@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:Wk 24: A5: The Question of God
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-47@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270621
+SUMMARY:Wk 24: A1b: Elementary New Testament Greek
+DESCRIPTION:Participles. Output: Exercises and 10 to 15 lines of reading.
+  4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-48@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270628
+SUMMARY:Wk 25: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-49@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270628
+SUMMARY:Wk 25: A1b: Elementary New Testament Greek
+DESCRIPTION:Subjunctive\, infinitive and conditionals. Output: Exercises 
+ and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-50@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270705
+SUMMARY:Wk 26: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:The invention of 'world religions'\; Empire and the science o
+ f religion. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-51@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270628
+DTEND;VALUE=DATE:20270705
+SUMMARY:Wk 26: A1b: Elementary New Testament Greek
+DESCRIPTION:Subjunctive\, infinitive and conditionals. Output: Exercises 
+ and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-52@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270712
+SUMMARY:Wk 27: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Orientalism and its critics\; Judaism: religion\, people or l
+ aw?. Output: Reading notes and a source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-53@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270712
+SUMMARY:Wk 27: A1b: Elementary New Testament Greek
+DESCRIPTION:Subjunctive\, infinitive and conditionals. Output: Exercises 
+ and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-54@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+SUMMARY:Wk 28: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Islam: texts\, law and practice. Output: Essay 1 (2\,000 word
+ s). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-55@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270719
+SUMMARY:Wk 28: A1b: Elementary New Testament Greek
+DESCRIPTION:Subjunctive\, infinitive and conditionals. Output: Exercises 
+ and 10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-56@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270726
+SUMMARY:Wk 29: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Hinduism: one tradition or many?. Output: Reading notes and a
+  source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-57@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270719
+DTEND;VALUE=DATE:20270726
+SUMMARY:Wk 29: A1b: Elementary New Testament Greek
+DESCRIPTION:Perfect tense\, contract and -mi verbs. Output: Exercises and
+  10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-58@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270802
+SUMMARY:Wk 30: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Buddhism: from Asia to the modern West. Output: Reading notes
+ . 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-59@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270726
+DTEND;VALUE=DATE:20270802
+SUMMARY:Wk 30: A1b: Elementary New Testament Greek
+DESCRIPTION:Perfect tense\, contract and -mi verbs. Output: Exercises and
+  10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-60@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270809
+SUMMARY:Wk 31: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Christianity as a world religion. Output: Essay 2 (2\,000 wor
+ ds). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-61@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270809
+SUMMARY:Wk 31: A1b: Elementary New Testament Greek
+DESCRIPTION:Perfect tense\, contract and -mi verbs. Output: Exercises and
+  10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-62@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270816
+SUMMARY:Wk 32: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Globalisation and reform. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-63@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270816
+SUMMARY:Wk 32: A1b: Elementary New Testament Greek
+DESCRIPTION:Perfect tense\, contract and -mi verbs. Output: Exercises and
+  10 to 15 lines of reading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-64@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270823
+SUMMARY:Wk 33: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Interreligious dialogue: aims and limits. Output: Reading not
+ es and a source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-65@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270823
+SUMMARY:Wk 33: A1b: Elementary New Testament Greek
+DESCRIPTION:Reading John 9-12. Output: Exercises and 10 to 15 lines of re
+ ading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-66@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270830
+SUMMARY:Wk 34: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Research for the long essay: choose a question\, build a bibl
+ iography. Output: Outline and annotated bibliography. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-67@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270823
+DTEND;VALUE=DATE:20270830
+SUMMARY:Wk 34: A1b: Elementary New Testament Greek
+DESCRIPTION:Reading John 9-12. Output: Exercises and 10 to 15 lines of re
+ ading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-68@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270906
+SUMMARY:Wk 35: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Write the long essay. Output: Full draft. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-69@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270906
+SUMMARY:Wk 35: A1b: Elementary New Testament Greek
+DESCRIPTION:Reading John 9-12. Output: Exercises and 10 to 15 lines of re
+ ading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-70@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270913
+SUMMARY:Wk 36: A7: Studying World Religions: History\, Comparison\, Dialo
+ gue
+DESCRIPTION:Revise. Output: Final essay with references. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-71@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270913
+SUMMARY:Wk 36: A1b: Elementary New Testament Greek
+DESCRIPTION:Reading John 9-12. Output: Exercises and 10 to 15 lines of re
+ ading. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-72@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270920
+SUMMARY:Wk 37: A8: Philosophy of Religion
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-73@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270920
+SUMMARY:Wk 37: A1b: Elementary New Testament Greek
+DESCRIPTION:Unseen translation. Output: Four unseens under time. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-74@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270927
+SUMMARY:Wk 38: A8: Philosophy of Religion
+DESCRIPTION:Plato\, the Good and the divine\; Ontological arguments. Outp
+ ut: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-75@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270927
+SUMMARY:Wk 38: A1b: Elementary New Testament Greek
+DESCRIPTION:Unseen translation. Output: Four unseens under time. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-76@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271004
+SUMMARY:Wk 39: A8: Philosophy of Religion
+DESCRIPTION:Cosmological arguments\; Design arguments. Output: Reading no
+ tes and a source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-77@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20270927
+DTEND;VALUE=DATE:20271004
+SUMMARY:Wk 39: A1b: Elementary New Testament Greek
+DESCRIPTION:Unseen translation. Output: Four unseens under time. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-78@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271011
+SUMMARY:Wk 40: A8: Philosophy of Religion
+DESCRIPTION:Religious language: analogy and negation. Output: Essay 1 (2\
+ ,000 words). 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-79@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271011
+SUMMARY:Wk 40: A1b: Elementary New Testament Greek
+DESCRIPTION:Unseen translation. Output: Four unseens under time. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-80@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271018
+SUMMARY:Wk 41: A8: Philosophy of Religion
+DESCRIPTION:Divine simplicity and eternity. Output: Reading notes and a s
+ ource commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-81@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271018
+SUMMARY:Wk 41: A1b: Elementary New Testament Greek
+DESCRIPTION:Mock exam. Output: Full paper in three hours. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-82@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+SUMMARY:Wk 42: A8: Philosophy of Religion
+DESCRIPTION:Evil. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-83@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271025
+SUMMARY:Wk 42: A1b: Elementary New Testament Greek
+DESCRIPTION:Mock exam. Output: Full paper in three hours. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-84@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+SUMMARY:Wk 43: A8: Philosophy of Religion
+DESCRIPTION:Religious experience. Output: Essay 2 (2\,000 words). 10 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-85@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271101
+SUMMARY:Wk 43: A1b: Elementary New Testament Greek
+DESCRIPTION:Mock exam. Output: Full paper in three hours. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-86@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+SUMMARY:Wk 44: A8: Philosophy of Religion
+DESCRIPTION:Faith and reason. Output: Reading notes. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-87@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271108
+SUMMARY:Wk 44: A1b: Elementary New Testament Greek
+DESCRIPTION:Mock exam. Output: Full paper in three hours. 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-88@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271115
+SUMMARY:Wk 45: A8: Philosophy of Religion
+DESCRIPTION:Hume and Kant as critics of natural theology. Output: Reading
+  notes and a source commentary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-89@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271115
+SUMMARY:Wk 45: A1b: Elementary New Testament Greek
+DESCRIPTION:Review. Output: Correct the mock\; relearn weak forms. 4 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-90@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271122
+SUMMARY:Wk 46: A8: Philosophy of Religion
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-91@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271122
+SUMMARY:Wk 46: A1b: Elementary New Testament Greek
+DESCRIPTION:Review. Output: Correct the mock\; relearn weak forms. 4 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-92@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271129
+SUMMARY:Wk 47: A8: Philosophy of Religion
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-93@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271122
+DTEND;VALUE=DATE:20271129
+SUMMARY:Wk 47: A1b: Elementary New Testament Greek
+DESCRIPTION:Review. Output: Correct the mock\; relearn weak forms. 4 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-94@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271206
+SUMMARY:Wk 48: A8: Philosophy of Religion
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 10 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-95@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271129
+DTEND;VALUE=DATE:20271206
+SUMMARY:Wk 48: A1b: Elementary New Testament Greek
+DESCRIPTION:Review. Output: Correct the mock\; relearn weak forms. 4 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-96@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271206
+DTEND;VALUE=DATE:20271213
+SUMMARY:Wk 49: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-97@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271220
+SUMMARY:Wk 50: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-98@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271220
+DTEND;VALUE=DATE:20271227
+SUMMARY:Wk 51: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-99@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20280103
+SUMMARY:Wk 52: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-100@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280103
+DTEND;VALUE=DATE:20280110
+SUMMARY:Wk 53: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-101@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280110
+DTEND;VALUE=DATE:20280117
+SUMMARY:Wk 54: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Introducing Paul\; Introducing John. Output: Reading notes. 1
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-102@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280117
+DTEND;VALUE=DATE:20280124
+SUMMARY:Wk 55: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:How to compare\; God and creation. Output: Reading notes and 
+ a source commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-103@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280124
+DTEND;VALUE=DATE:20280131
+SUMMARY:Wk 56: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Christ\; Salvation and the Spirit. Output: Essay 1 (2\,000 wo
+ rds). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-104@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280131
+DTEND;VALUE=DATE:20280207
+SUMMARY:Wk 57: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Ethics\; Eschatology. Output: Reading notes and a source comm
+ entary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-105@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280207
+DTEND;VALUE=DATE:20280214
+SUMMARY:Wk 58: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Judaism. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-106@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280214
+DTEND;VALUE=DATE:20280221
+SUMMARY:Wk 59: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Hellenism. Output: Essay 2 (2\,000 words). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-107@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280221
+DTEND;VALUE=DATE:20280228
+SUMMARY:Wk 60: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:The Roman Empire. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-108@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280228
+DTEND;VALUE=DATE:20280306
+SUMMARY:Wk 61: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Wider early Christianity. Output: Reading notes and a source 
+ commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-109@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280306
+DTEND;VALUE=DATE:20280313
+SUMMARY:Wk 62: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-110@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280313
+DTEND;VALUE=DATE:20280320
+SUMMARY:Wk 63: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-111@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280320
+DTEND;VALUE=DATE:20280327
+SUMMARY:Wk 64: B4: Paul and John: The First Christian Thinkers in Compara
+ tive Perspective
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-112@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280327
+DTEND;VALUE=DATE:20280403
+SUMMARY:Wk 65: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-113@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280403
+DTEND;VALUE=DATE:20280410
+SUMMARY:Wk 66: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Trinity and theological language\; Operations and processions
+ . Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-114@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280410
+DTEND;VALUE=DATE:20280417
+SUMMARY:Wk 67: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Trinity and ethics\; Why the incarnation?. Output: Reading no
+ tes and a source commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-115@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280424
+SUMMARY:Wk 68: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Divinity and humanity in Christ. Output: Essay 1 (2\,000 word
+ s). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-116@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280424
+DTEND;VALUE=DATE:20280501
+SUMMARY:Wk 69: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Christ's presence. Output: Reading notes and a source comment
+ ary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-117@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280508
+SUMMARY:Wk 70: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Sin. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-118@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280515
+SUMMARY:Wk 71: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Justification and human agency. Output: Essay 2 (2\,000 words
+ ). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-119@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280515
+DTEND;VALUE=DATE:20280522
+SUMMARY:Wk 72: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:The cross and its critics. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-120@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280522
+DTEND;VALUE=DATE:20280529
+SUMMARY:Wk 73: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Liberation and salvation. Output: Reading notes and a source 
+ commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-121@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280529
+DTEND;VALUE=DATE:20280605
+SUMMARY:Wk 74: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-122@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280605
+DTEND;VALUE=DATE:20280612
+SUMMARY:Wk 75: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-123@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280612
+DTEND;VALUE=DATE:20280619
+SUMMARY:Wk 76: B8: Christ\, Salvation\, and the Trinity
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-124@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280619
+DTEND;VALUE=DATE:20280626
+SUMMARY:Wk 77: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-125@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280626
+DTEND;VALUE=DATE:20280703
+SUMMARY:Wk 78: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:The One: Plotinus\; Is God one or many? Unity and Trinity. Ou
+ tput: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-126@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280703
+DTEND;VALUE=DATE:20280710
+SUMMARY:Wk 79: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Creation\, emanation and necessity\; Spinoza: God or nature. 
+ Output: Reading notes and a source commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-127@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280710
+DTEND;VALUE=DATE:20280717
+SUMMARY:Wk 80: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:The soul: Plato to Descartes. Output: Essay 1 (2\,000 words).
+  14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-128@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280717
+DTEND;VALUE=DATE:20280724
+SUMMARY:Wk 81: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Freedom and foreknowledge. Output: Reading notes and a source
+  commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-129@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280724
+DTEND;VALUE=DATE:20280731
+SUMMARY:Wk 82: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Kant: freedom\, God and immortality. Output: Reading notes. 1
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-130@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280731
+DTEND;VALUE=DATE:20280807
+SUMMARY:Wk 83: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Hegel: spirit and history. Output: Essay 2 (2\,000 words). 14
+  hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-131@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280807
+DTEND;VALUE=DATE:20280814
+SUMMARY:Wk 84: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Divine action. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-132@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280814
+DTEND;VALUE=DATE:20280821
+SUMMARY:Wk 85: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Knowing God. Output: Reading notes and a source commentary. 1
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-133@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280828
+SUMMARY:Wk 86: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-134@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280828
+DTEND;VALUE=DATE:20280904
+SUMMARY:Wk 87: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-135@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280904
+DTEND;VALUE=DATE:20280911
+SUMMARY:Wk 88: B10: Philosophy of Religion: God\, Freedom and the Soul
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-136@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280911
+DTEND;VALUE=DATE:20280918
+SUMMARY:Wk 89: B15: Introduction to Islam
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-137@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280925
+SUMMARY:Wk 90: B15: Introduction to Islam
+DESCRIPTION:Arabia and Islamic origins\; The Qur'an. Output: Reading note
+ s. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-138@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20280925
+DTEND;VALUE=DATE:20281002
+SUMMARY:Wk 91: B15: Introduction to Islam
+DESCRIPTION:The Prophet: sira and hadith\; Early community and succession
+ . Output: Reading notes and a source commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-139@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281002
+DTEND;VALUE=DATE:20281009
+SUMMARY:Wk 92: B15: Introduction to Islam
+DESCRIPTION:Sunni and Shi'i Islam\; Law and the schools. Output: Essay 1 
+ (2\,000 words). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-140@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281009
+DTEND;VALUE=DATE:20281016
+SUMMARY:Wk 93: B15: Introduction to Islam
+DESCRIPTION:Kalam theology\; Philosophy. Output: Reading notes and a sour
+ ce commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-141@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281016
+DTEND;VALUE=DATE:20281023
+SUMMARY:Wk 94: B15: Introduction to Islam
+DESCRIPTION:Sufism\; Ritual and devotion. Output: Reading notes. 14 hours
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-142@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281023
+DTEND;VALUE=DATE:20281030
+SUMMARY:Wk 95: B15: Introduction to Islam
+DESCRIPTION:Women and gender. Output: Essay 2 (2\,000 words). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-143@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281030
+DTEND;VALUE=DATE:20281106
+SUMMARY:Wk 96: B15: Introduction to Islam
+DESCRIPTION:Reform and modernity. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-144@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281106
+DTEND;VALUE=DATE:20281113
+SUMMARY:Wk 97: B15: Introduction to Islam
+DESCRIPTION:Literature and the arts. Output: Reading notes and a source c
+ ommentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-145@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281113
+DTEND;VALUE=DATE:20281120
+SUMMARY:Wk 98: B15: Introduction to Islam
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-146@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281120
+DTEND;VALUE=DATE:20281127
+SUMMARY:Wk 99: B15: Introduction to Islam
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-147@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281127
+DTEND;VALUE=DATE:20281204
+SUMMARY:Wk 100: B15: Introduction to Islam
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-148@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281204
+DTEND;VALUE=DATE:20281211
+SUMMARY:Wk 101: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-149@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281211
+DTEND;VALUE=DATE:20281218
+SUMMARY:Wk 102: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-150@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281218
+DTEND;VALUE=DATE:20281225
+SUMMARY:Wk 103: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-151@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20290101
+SUMMARY:Wk 104: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-152@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290108
+SUMMARY:Wk 105: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-153@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290108
+DTEND;VALUE=DATE:20290115
+SUMMARY:Wk 106: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Introducing 'theology' and 'natural science'. Output: Reading
+  notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-154@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290115
+DTEND;VALUE=DATE:20290122
+SUMMARY:Wk 107: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Thinking theologically about research. Output: Reading notes 
+ and a source commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-155@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290122
+DTEND;VALUE=DATE:20290129
+SUMMARY:Wk 108: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Theology after Darwin. Output: Essay 1 (2\,000 words). 14 hou
+ rs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-156@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290129
+DTEND;VALUE=DATE:20290205
+SUMMARY:Wk 109: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Non-human creatures. Output: Reading notes and a source comme
+ ntary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-157@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290205
+DTEND;VALUE=DATE:20290212
+SUMMARY:Wk 110: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Technology and spiritual formation. Output: Reading notes. 14
+  hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-158@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290212
+DTEND;VALUE=DATE:20290219
+SUMMARY:Wk 111: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Cognitive science of religion. Output: Essay 2 (2\,000 words)
+ . 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-159@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290219
+DTEND;VALUE=DATE:20290226
+SUMMARY:Wk 112: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Neuroscience\, mysticism and religious experience. Output: Re
+ ading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-160@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290226
+DTEND;VALUE=DATE:20290305
+SUMMARY:Wk 113: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Mental illness and wellbeing. Output: Reading notes and a sou
+ rce commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-161@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290305
+DTEND;VALUE=DATE:20290312
+SUMMARY:Wk 114: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-162@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290312
+DTEND;VALUE=DATE:20290319
+SUMMARY:Wk 115: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-163@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290319
+DTEND;VALUE=DATE:20290326
+SUMMARY:Wk 116: C12: Theology and the Natural Sciences: God and Creatures
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-164@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290326
+DTEND;VALUE=DATE:20290402
+SUMMARY:Wk 117: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-165@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290402
+DTEND;VALUE=DATE:20290409
+SUMMARY:Wk 118: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:What was colonialism?. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-166@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290409
+DTEND;VALUE=DATE:20290416
+SUMMARY:Wk 119: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Theology and race. Output: Reading notes and a source comment
+ ary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-167@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290416
+DTEND;VALUE=DATE:20290423
+SUMMARY:Wk 120: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:The invention of 'African religion'. Output: Essay 1 (2\,000 
+ words). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-168@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290423
+DTEND;VALUE=DATE:20290430
+SUMMARY:Wk 121: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Christianity and development. Output: Reading notes and a sou
+ rce commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-169@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290430
+DTEND;VALUE=DATE:20290507
+SUMMARY:Wk 122: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Christian nations and secular pasts. Output: Reading notes. 1
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-170@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290507
+DTEND;VALUE=DATE:20290514
+SUMMARY:Wk 123: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Gender\, sex and the Christian body. Output: Essay 2 (2\,000 
+ words). 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-171@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290514
+DTEND;VALUE=DATE:20290521
+SUMMARY:Wk 124: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Migration and diaspora. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-172@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290521
+DTEND;VALUE=DATE:20290528
+SUMMARY:Wk 125: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Decolonising Christian art. Output: Reading notes and a sourc
+ e commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-173@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290528
+DTEND;VALUE=DATE:20290604
+SUMMARY:Wk 126: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Research for the long essay: choose a question\, build a bibl
+ iography. Output: Outline and annotated bibliography. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-174@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290604
+DTEND;VALUE=DATE:20290611
+SUMMARY:Wk 127: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Write the long essay. Output: Full draft. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-175@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290611
+DTEND;VALUE=DATE:20290618
+SUMMARY:Wk 128: C24: World Christianities: Decolonising Christendom?
+DESCRIPTION:Revise. Output: Final essay with references. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-176@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290618
+DTEND;VALUE=DATE:20290625
+SUMMARY:Wk 129: C26: The Great Chain of Being
+DESCRIPTION:Orientation: read the syllabus and one introductory article\;
+  skim the main book. Output: One-page map of the subject. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-177@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290625
+DTEND;VALUE=DATE:20290702
+SUMMARY:Wk 130: C26: The Great Chain of Being
+DESCRIPTION:Being or the One? Transcendence. Output: Reading notes. 14 ho
+ urs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-178@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290702
+DTEND;VALUE=DATE:20290709
+SUMMARY:Wk 131: C26: The Great Chain of Being
+DESCRIPTION:The most perfect being and plenitude. Output: Reading notes a
+ nd a source commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-179@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290709
+DTEND;VALUE=DATE:20290716
+SUMMARY:Wk 132: C26: The Great Chain of Being
+DESCRIPTION:Logos and divine ideas. Output: Essay 1 (2\,000 words). 14 ho
+ urs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-180@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290716
+DTEND;VALUE=DATE:20290723
+SUMMARY:Wk 133: C26: The Great Chain of Being
+DESCRIPTION:Sameness and otherness. Output: Reading notes and a source co
+ mmentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-181@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290723
+DTEND;VALUE=DATE:20290730
+SUMMARY:Wk 134: C26: The Great Chain of Being
+DESCRIPTION:Creation and divine causation. Output: Reading notes. 14 hour
+ s.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-182@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290730
+DTEND;VALUE=DATE:20290806
+SUMMARY:Wk 135: C26: The Great Chain of Being
+DESCRIPTION:Hierarchy and sacred order. Output: Essay 2 (2\,000 words). 1
+ 4 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-183@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290806
+DTEND;VALUE=DATE:20290813
+SUMMARY:Wk 136: C26: The Great Chain of Being
+DESCRIPTION:Materialism and panpsychism. Output: Reading notes. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-184@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290813
+DTEND;VALUE=DATE:20290820
+SUMMARY:Wk 137: C26: The Great Chain of Being
+DESCRIPTION:Return and grades of reality. Output: Reading notes and a sou
+ rce commentary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-185@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290820
+DTEND;VALUE=DATE:20290827
+SUMMARY:Wk 138: C26: The Great Chain of Being
+DESCRIPTION:Rewrite the weaker essay. Output: Improved essay. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-186@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290827
+DTEND;VALUE=DATE:20290903
+SUMMARY:Wk 139: C26: The Great Chain of Being
+DESCRIPTION:Mock exam. Output: Three questions in three hours. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-187@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290903
+DTEND;VALUE=DATE:20290910
+SUMMARY:Wk 140: C26: The Great Chain of Being
+DESCRIPTION:Review. Output: Mark the mock against the rubric\; one-page s
+ ummary. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-188@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290910
+DTEND;VALUE=DATE:20290917
+SUMMARY:Wk 141: Dissertation (10\,000 words)
+DESCRIPTION:Choose the question\; write a one-page proposal. Output: See 
+ DISSERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-189@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290917
+DTEND;VALUE=DATE:20290924
+SUMMARY:Wk 142: Dissertation (10\,000 words)
+DESCRIPTION:Search the literature\; start the bibliography. Output: See D
+ ISSERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-190@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20290924
+DTEND;VALUE=DATE:20291001
+SUMMARY:Wk 143: Dissertation (10\,000 words)
+DESCRIPTION:Read the primary sources. Output: See DISSERTATION.md. 14 hou
+ rs.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-191@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291001
+DTEND;VALUE=DATE:20291008
+SUMMARY:Wk 144: Dissertation (10\,000 words)
+DESCRIPTION:Read the main critics. Output: See DISSERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-192@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291008
+DTEND;VALUE=DATE:20291015
+SUMMARY:Wk 145: Dissertation (10\,000 words)
+DESCRIPTION:Outline with an argument in one sentence. Output: See DISSERT
+ ATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-193@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291015
+DTEND;VALUE=DATE:20291022
+SUMMARY:Wk 146: Dissertation (10\,000 words)
+DESCRIPTION:Draft section 1. Output: See DISSERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-194@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291022
+DTEND;VALUE=DATE:20291029
+SUMMARY:Wk 147: Dissertation (10\,000 words)
+DESCRIPTION:Draft section 2. Output: See DISSERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-195@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291029
+DTEND;VALUE=DATE:20291105
+SUMMARY:Wk 148: Dissertation (10\,000 words)
+DESCRIPTION:Draft section 3. Output: See DISSERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-196@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291105
+DTEND;VALUE=DATE:20291112
+SUMMARY:Wk 149: Dissertation (10\,000 words)
+DESCRIPTION:Introduction and conclusion. Output: See DISSERTATION.md. 14 
+ hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-197@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291112
+DTEND;VALUE=DATE:20291119
+SUMMARY:Wk 150: Dissertation (10\,000 words)
+DESCRIPTION:Ask one informed reader for comments. Output: See DISSERTATIO
+ N.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-198@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291119
+DTEND;VALUE=DATE:20291126
+SUMMARY:Wk 151: Dissertation (10\,000 words)
+DESCRIPTION:Revise the argument\; check every reference. Output: See DISS
+ ERTATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-199@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291126
+DTEND;VALUE=DATE:20291203
+SUMMARY:Wk 152: Dissertation (10\,000 words)
+DESCRIPTION:Proofread\, format and submit to yourself. Output: See DISSER
+ TATION.md. 14 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-200@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291203
+DTEND;VALUE=DATE:20291210
+SUMMARY:Wk 153: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-201@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291210
+DTEND;VALUE=DATE:20291217
+SUMMARY:Wk 154: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-202@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291217
+DTEND;VALUE=DATE:20291224
+SUMMARY:Wk 155: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:trip-203@cambridge-theology-self-study
+DTSTAMP:20261226T000000Z
+DTSTART;VALUE=DATE:20291224
+DTEND;VALUE=DATE:20291231
+SUMMARY:Wk 156: Rest and catch-up
+DESCRIPTION:Catch up on anything unfinished\, then rest. Output: Update P
+ ROGRESS.md. 0 hours.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
